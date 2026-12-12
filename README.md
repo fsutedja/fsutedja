@@ -10,7 +10,7 @@ Applied Mathematics (Data Science) at UC Berkeley
    
    🎮 [Steam game suggestor](https://github.com/steamgamesdata198-fa26/streamlit-steam-game-success-app), recommending similar games with tags, descriptions, names and price
 
-   🧁 [Munch Bunch](https://github.com/fsutedja/munchbunch), a group dining recommender
+   🧁 [Munch Bunch](https://github.com/fsutedja/munchbunch), a group dining recommender + [blog](https://github.com/fsutedja/munchbunch-blog)
 
 ## Talk to me!
 
