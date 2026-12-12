@@ -8,7 +8,9 @@ Applied Mathematics (Data Science) at UC Berkeley
    
    🏀 [NothingButNet](https://github.com/e-ayah/nothingbutnet), a basketball free shooting form analyzer
    
-   🎮 [Steam game suggestor](https://github.com/steamgamesdata198-fa26/streamlit-steam-game-success-app)
+   🎮 [Steam game suggestor](https://github.com/steamgamesdata198-fa26/streamlit-steam-game-success-app), recommending similar games with tags, descriptions, names and price
+
+   🧁 Munch Bunch, a group dining recommender
 
 ## Talk to me!
 
